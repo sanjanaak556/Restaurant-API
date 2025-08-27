@@ -1,0 +1,656 @@
+[
+  {
+    "id": 1,
+    "name": "Adil Hotel",
+    "rating": 4.2,
+    "deliveryTime": "39-46 mins",
+    "cuisine": [
+      "Biryani",
+      "Tandoor"
+    ],
+    "location": "Parasia Road",
+    "offer": "\u20b9175 OFF ABOVE \u20b9699",
+    "image": "https://via.placeholder.com/300x200?text=Adil+Hotel"
+  },
+  {
+    "id": 2,
+    "name": "Hotel Sai Nath & Sai Restaurant",
+    "rating": 4.2,
+    "deliveryTime": "26-48 mins",
+    "cuisine": [
+      "North Indian",
+      "South Indian",
+      "Chinese"
+    ],
+    "location": "Station Road",
+    "offer": "\u20b9100 OFF ABOVE \u20b9499",
+    "image": "https://via.placeholder.com/300x200?text=Hotel+Sai+Nath+&+Sai+Restaurant"
+  },
+  {
+    "id": 3,
+    "name": "Satkar Restaurant",
+    "rating": 4.5,
+    "deliveryTime": "21-49 mins",
+    "cuisine": [
+      "South Indian",
+      "Desserts"
+    ],
+    "location": "MG Road",
+    "offer": "Buy 1 Get 1 Free",
+    "image": "https://via.placeholder.com/300x200?text=Satkar+Restaurant"
+  },
+  {
+    "id": 4,
+    "name": "Bakery World",
+    "rating": 4.5,
+    "deliveryTime": "24-52 mins",
+    "cuisine": [
+      "Bakery",
+      "Ice Cream"
+    ],
+    "location": "Parasia Road",
+    "offer": "\u20b950 OFF ABOVE \u20b9299",
+    "image": "https://via.placeholder.com/300x200?text=Bakery+World"
+  },
+  {
+    "id": 5,
+    "name": "Pizza Palace",
+    "rating": 4.3,
+    "deliveryTime": "35-52 mins",
+    "cuisine": [
+      "Italian",
+      "Pizza",
+      "Pasta"
+    ],
+    "location": "Central Mall",
+    "offer": "\u20b9200 OFF ABOVE \u20b9999",
+    "image": "https://via.placeholder.com/300x200?text=Pizza+Palace"
+  },
+  {
+    "id": 6,
+    "name": "Burger Hub",
+    "rating": 4.7,
+    "deliveryTime": "37-46 mins",
+    "cuisine": [
+      "Burgers",
+      "Fries",
+      "Shakes"
+    ],
+    "location": "Nehru Nagar",
+    "offer": "Buy 1 Get 1 Free",
+    "image": "https://via.placeholder.com/300x200?text=Burger+Hub"
+  },
+  {
+    "id": 7,
+    "name": "Royal Thali",
+    "rating": 4.1,
+    "deliveryTime": "23-45 mins",
+    "cuisine": [
+      "Rajasthani",
+      "Gujarati",
+      "Thali"
+    ],
+    "location": "College Road",
+    "offer": "ITEMS AT \u20b999",
+    "image": "https://via.placeholder.com/300x200?text=Royal+Thali"
+  },
+  {
+    "id": 8,
+    "name": "Chinese Express",
+    "rating": 4.5,
+    "deliveryTime": "27-53 mins",
+    "cuisine": [
+      "Chinese",
+      "Asian"
+    ],
+    "location": "Old Bazar",
+    "offer": "Buy 1 Get 1 Free",
+    "image": "https://via.placeholder.com/300x200?text=Chinese+Express"
+  },
+  {
+    "id": 9,
+    "name": "Spice Garden",
+    "rating": 4.7,
+    "deliveryTime": "37-46 mins",
+    "cuisine": [
+      "North Indian",
+      "Biryani"
+    ],
+    "location": "Main Market",
+    "offer": "\u20b9200 OFF ABOVE \u20b9999",
+    "image": "https://via.placeholder.com/300x200?text=Spice+Garden"
+  },
+  {
+    "id": 10,
+    "name": "Sweet Tooth",
+    "rating": 4.4,
+    "deliveryTime": "37-53 mins",
+    "cuisine": [
+      "Bakery",
+      "Desserts"
+    ],
+    "location": "Satkar Chowk",
+    "offer": "\u20b9150 OFF ABOVE \u20b9699",
+    "image": "https://via.placeholder.com/300x200?text=Sweet+Tooth"
+  },
+  {
+    "id": 11,
+    "name": "Urban Tandoor",
+    "rating": 4.6,
+    "deliveryTime": "28-52 mins",
+    "cuisine": [
+      "Mughlai",
+      "North Indian"
+    ],
+    "location": "Central Mall",
+    "offer": "\u20b950 OFF ABOVE \u20b9299",
+    "image": "https://via.placeholder.com/300x200?text=Urban+Tandoor"
+  },
+  {
+    "id": 12,
+    "name": "Punjab Grill",
+    "rating": 4.2,
+    "deliveryTime": "39-49 mins",
+    "cuisine": [
+      "Punjabi",
+      "Tandoor"
+    ],
+    "location": "Satkar Chowk",
+    "offer": "ITEMS AT \u20b999",
+    "image": "https://via.placeholder.com/300x200?text=Punjab+Grill"
+  },
+  {
+    "id": 13,
+    "name": "Tandoori Nights",
+    "rating": 4.1,
+    "deliveryTime": "37-42 mins",
+    "cuisine": [
+      "Tandoor",
+      "Biryani"
+    ],
+    "location": "Parasia Road",
+    "offer": "\u20b9200 OFF ABOVE \u20b9999",
+    "image": "https://via.placeholder.com/300x200?text=Tandoori+Nights"
+  },
+  {
+    "id": 14,
+    "name": "Veggie Delight",
+    "rating": 4.6,
+    "deliveryTime": "28-44 mins",
+    "cuisine": [
+      "Vegetarian",
+      "Indian"
+    ],
+    "location": "Parasia Road",
+    "offer": "\u20b9100 OFF ABOVE \u20b9499",
+    "image": "https://via.placeholder.com/300x200?text=Veggie+Delight"
+  },
+  {
+    "id": 15,
+    "name": "Non-Veg Junction",
+    "rating": 4.2,
+    "deliveryTime": "27-41 mins",
+    "cuisine": [
+      "Non-Veg",
+      "Mughlai"
+    ],
+    "location": "Central Mall",
+    "offer": "ITEMS AT \u20b999",
+    "image": "https://via.placeholder.com/300x200?text=Non-Veg+Junction"
+  },
+  {
+    "id": 16,
+    "name": "Ocean\u2019s Catch",
+    "rating": 4.6,
+    "deliveryTime": "36-47 mins",
+    "cuisine": [
+      "Seafood",
+      "Chinese"
+    ],
+    "location": "Old Bazar",
+    "offer": "Buy 1 Get 1 Free",
+    "image": "https://via.placeholder.com/300x200?text=Ocean\u2019s+Catch"
+  },
+  {
+    "id": 17,
+    "name": "Rolls King",
+    "rating": 3.9,
+    "deliveryTime": "37-55 mins",
+    "cuisine": [
+      "Rolls",
+      "Fast Food"
+    ],
+    "location": "Satkar Chowk",
+    "offer": "ITEMS AT \u20b999",
+    "image": "https://via.placeholder.com/300x200?text=Rolls+King"
+  },
+  {
+    "id": 18,
+    "name": "Kebab Factory",
+    "rating": 4.2,
+    "deliveryTime": "25-55 mins",
+    "cuisine": [
+      "Kebabs",
+      "Mughlai"
+    ],
+    "location": "Main Market",
+    "offer": "\u20b9150 OFF ABOVE \u20b9699",
+    "image": "https://via.placeholder.com/300x200?text=Kebab+Factory"
+  },
+  {
+    "id": 19,
+    "name": "Momo Mania",
+    "rating": 3.8,
+    "deliveryTime": "40-43 mins",
+    "cuisine": [
+      "Tibetan",
+      "Chinese"
+    ],
+    "location": "Station Road",
+    "offer": "Buy 1 Get 1 Free",
+    "image": "https://via.placeholder.com/300x200?text=Momo+Mania"
+  },
+  {
+    "id": 20,
+    "name": "Foodie\u2019s Hub",
+    "rating": 4.0,
+    "deliveryTime": "40-47 mins",
+    "cuisine": [
+      "Indian",
+      "Snacks"
+    ],
+    "location": "Nehru Nagar",
+    "offer": null,
+    "image": "https://via.placeholder.com/300x200?text=Foodie\u2019s+Hub"
+  },
+  {
+    "id": 21,
+    "name": "Taste of India",
+    "rating": 4.6,
+    "deliveryTime": "24-51 mins",
+    "cuisine": [
+      "North Indian",
+      "Curry"
+    ],
+    "location": "Main Market",
+    "offer": "\u20b9200 OFF ABOVE \u20b9999",
+    "image": "https://via.placeholder.com/300x200?text=Taste+of+India"
+  },
+  {
+    "id": 22,
+    "name": "South Spice",
+    "rating": 4.2,
+    "deliveryTime": "20-52 mins",
+    "cuisine": [
+      "South Indian",
+      "Dosa"
+    ],
+    "location": "Parasia Road",
+    "offer": "\u20b9200 OFF ABOVE \u20b9999",
+    "image": "https://via.placeholder.com/300x200?text=South+Spice"
+  },
+  {
+    "id": 23,
+    "name": "Shahi Biryani",
+    "rating": 4.1,
+    "deliveryTime": "25-53 mins",
+    "cuisine": [
+      "Biryani",
+      "Kebabs"
+    ],
+    "location": "Station Road",
+    "offer": null,
+    "image": "https://via.placeholder.com/300x200?text=Shahi+Biryani"
+  },
+  {
+    "id": 24,
+    "name": "Creamy Treats",
+    "rating": 3.8,
+    "deliveryTime": "35-45 mins",
+    "cuisine": [
+      "Cakes",
+      "Desserts"
+    ],
+    "location": "City Center",
+    "offer": "\u20b950 OFF ABOVE \u20b9299",
+    "image": "https://via.placeholder.com/300x200?text=Creamy+Treats"
+  },
+  {
+    "id": 25,
+    "name": "Cafe Mocha",
+    "rating": 4.4,
+    "deliveryTime": "23-41 mins",
+    "cuisine": [
+      "Cafe",
+      "Coffee"
+    ],
+    "location": "Station Road",
+    "offer": "\u20b9150 OFF ABOVE \u20b9699",
+    "image": "https://via.placeholder.com/300x200?text=Cafe+Mocha"
+  },
+  {
+    "id": 26,
+    "name": "Donut Dreams",
+    "rating": 4.6,
+    "deliveryTime": "36-45 mins",
+    "cuisine": [
+      "Donuts",
+      "Bakery"
+    ],
+    "location": "MG Road",
+    "offer": "\u20b9150 OFF ABOVE \u20b9699",
+    "image": "https://via.placeholder.com/300x200?text=Donut+Dreams"
+  },
+  {
+    "id": 27,
+    "name": "Fresh Juice Center",
+    "rating": 3.9,
+    "deliveryTime": "37-49 mins",
+    "cuisine": [
+      "Juices",
+      "Smoothies"
+    ],
+    "location": "College Road",
+    "offer": "\u20b9150 OFF ABOVE \u20b9699",
+    "image": "https://via.placeholder.com/300x200?text=Fresh+Juice+Center"
+  },
+  {
+    "id": 28,
+    "name": "Hot & Spicy",
+    "rating": 4.0,
+    "deliveryTime": "35-47 mins",
+    "cuisine": [
+      "Chinese",
+      "Spicy"
+    ],
+    "location": "Central Mall",
+    "offer": "\u20b9150 OFF ABOVE \u20b9699",
+    "image": "https://via.placeholder.com/300x200?text=Hot+&+Spicy"
+  },
+  {
+    "id": 29,
+    "name": "Grill House",
+    "rating": 4.4,
+    "deliveryTime": "23-53 mins",
+    "cuisine": [
+      "Grill",
+      "BBQ"
+    ],
+    "location": "Parasia Road",
+    "offer": "\u20b9100 OFF ABOVE \u20b9499",
+    "image": "https://via.placeholder.com/300x200?text=Grill+House"
+  },
+  {
+    "id": 30,
+    "name": "Subway Express",
+    "rating": 4.1,
+    "deliveryTime": "36-51 mins",
+    "cuisine": [
+      "Sandwiches",
+      "Salads"
+    ],
+    "location": "College Road",
+    "offer": "ITEMS AT \u20b999",
+    "image": "https://via.placeholder.com/300x200?text=Subway+Express"
+  },
+  {
+    "id": 31,
+    "name": "BBQ Nation",
+    "rating": 4.0,
+    "deliveryTime": "22-54 mins",
+    "cuisine": [
+      "BBQ",
+      "Grill"
+    ],
+    "location": "College Road",
+    "offer": "\u20b950 OFF ABOVE \u20b9299",
+    "image": "https://via.placeholder.com/300x200?text=BBQ+Nation"
+  },
+  {
+    "id": 32,
+    "name": "Sushi World",
+    "rating": 4.0,
+    "deliveryTime": "35-55 mins",
+    "cuisine": [
+      "Japanese",
+      "Sushi"
+    ],
+    "location": "Parasia Road",
+    "offer": "\u20b9100 OFF ABOVE \u20b9499",
+    "image": "https://via.placeholder.com/300x200?text=Sushi+World"
+  },
+  {
+    "id": 33,
+    "name": "Dragon Wok",
+    "rating": 4.2,
+    "deliveryTime": "24-47 mins",
+    "cuisine": [
+      "Chinese",
+      "Thai"
+    ],
+    "location": "Satkar Chowk",
+    "offer": "\u20b950 OFF ABOVE \u20b9299",
+    "image": "https://via.placeholder.com/300x200?text=Dragon+Wok"
+  },
+  {
+    "id": 34,
+    "name": "Flavours of Punjab",
+    "rating": 4.4,
+    "deliveryTime": "28-46 mins",
+    "cuisine": [
+      "Punjabi",
+      "Tandoor"
+    ],
+    "location": "Central Mall",
+    "offer": null,
+    "image": "https://via.placeholder.com/300x200?text=Flavours+of+Punjab"
+  },
+  {
+    "id": 35,
+    "name": "Highway Dhaba",
+    "rating": 3.8,
+    "deliveryTime": "40-41 mins",
+    "cuisine": [
+      "Dhaba",
+      "Indian"
+    ],
+    "location": "College Road",
+    "offer": "\u20b9200 OFF ABOVE \u20b9999",
+    "image": "https://via.placeholder.com/300x200?text=Highway+Dhaba"
+  },
+  {
+    "id": 36,
+    "name": "Masala Magic",
+    "rating": 4.1,
+    "deliveryTime": "33-48 mins",
+    "cuisine": [
+      "Indian",
+      "Spicy"
+    ],
+    "location": "College Road",
+    "offer": null,
+    "image": "https://via.placeholder.com/300x200?text=Masala+Magic"
+  },
+  {
+    "id": 37,
+    "name": "Street Food Adda",
+    "rating": 4.4,
+    "deliveryTime": "26-41 mins",
+    "cuisine": [
+      "Street Food",
+      "Snacks"
+    ],
+    "location": "Nehru Nagar",
+    "offer": "\u20b9150 OFF ABOVE \u20b9699",
+    "image": "https://via.placeholder.com/300x200?text=Street+Food+Adda"
+  },
+  {
+    "id": 38,
+    "name": "Royal Bakers",
+    "rating": 4.2,
+    "deliveryTime": "23-41 mins",
+    "cuisine": [
+      "Bakery",
+      "Cakes"
+    ],
+    "location": "City Center",
+    "offer": "\u20b9100 OFF ABOVE \u20b9499",
+    "image": "https://via.placeholder.com/300x200?text=Royal+Bakers"
+  },
+  {
+    "id": 39,
+    "name": "Green Leaf",
+    "rating": 4.2,
+    "deliveryTime": "38-44 mins",
+    "cuisine": [
+      "Vegetarian",
+      "Healthy"
+    ],
+    "location": "College Road",
+    "offer": "\u20b9200 OFF ABOVE \u20b9999",
+    "image": "https://via.placeholder.com/300x200?text=Green+Leaf"
+  },
+  {
+    "id": 40,
+    "name": "Healthy Bite",
+    "rating": 4.5,
+    "deliveryTime": "21-52 mins",
+    "cuisine": [
+      "Salads",
+      "Healthy"
+    ],
+    "location": "City Center",
+    "offer": "ITEMS AT \u20b999",
+    "image": "https://via.placeholder.com/300x200?text=Healthy+Bite"
+  },
+  {
+    "id": 41,
+    "name": "Fast & Fresh",
+    "rating": 4.3,
+    "deliveryTime": "39-49 mins",
+    "cuisine": [
+      "Fast Food",
+      "Wraps"
+    ],
+    "location": "Nehru Nagar",
+    "offer": "\u20b950 OFF ABOVE \u20b9299",
+    "image": "https://via.placeholder.com/300x200?text=Fast+&+Fresh"
+  },
+  {
+    "id": 42,
+    "name": "Desi Rasoi",
+    "rating": 4.2,
+    "deliveryTime": "28-47 mins",
+    "cuisine": [
+      "Indian",
+      "Curry"
+    ],
+    "location": "City Center",
+    "offer": null,
+    "image": "https://via.placeholder.com/300x200?text=Desi+Rasoi"
+  },
+  {
+    "id": 43,
+    "name": "The Great Indian Thali",
+    "rating": 3.8,
+    "deliveryTime": "26-46 mins",
+    "cuisine": [
+      "Thali",
+      "North Indian"
+    ],
+    "location": "College Road",
+    "offer": "\u20b9200 OFF ABOVE \u20b9999",
+    "image": "https://via.placeholder.com/300x200?text=The+Great+Indian+Thali"
+  },
+  {
+    "id": 44,
+    "name": "Sandwich Stop",
+    "rating": 4.7,
+    "deliveryTime": "20-53 mins",
+    "cuisine": [
+      "Sandwiches",
+      "Fast Food"
+    ],
+    "location": "City Center",
+    "offer": "ITEMS AT \u20b999",
+    "image": "https://via.placeholder.com/300x200?text=Sandwich+Stop"
+  },
+  {
+    "id": 45,
+    "name": "Pasta Corner",
+    "rating": 4.2,
+    "deliveryTime": "21-47 mins",
+    "cuisine": [
+      "Italian",
+      "Pasta"
+    ],
+    "location": "College Road",
+    "offer": "\u20b9175 OFF ABOVE \u20b9699",
+    "image": "https://via.placeholder.com/300x200?text=Pasta+Corner"
+  },
+  {
+    "id": 46,
+    "name": "Choco World",
+    "rating": 4.7,
+    "deliveryTime": "22-46 mins",
+    "cuisine": [
+      "Chocolates",
+      "Desserts"
+    ],
+    "location": "Nehru Nagar",
+    "offer": "\u20b9200 OFF ABOVE \u20b9999",
+    "image": "https://via.placeholder.com/300x200?text=Choco+World"
+  },
+  {
+    "id": 47,
+    "name": "Cake Shop",
+    "rating": 3.9,
+    "deliveryTime": "21-45 mins",
+    "cuisine": [
+      "Cakes",
+      "Bakery"
+    ],
+    "location": "MG Road",
+    "offer": "\u20b9150 OFF ABOVE \u20b9699",
+    "image": "https://via.placeholder.com/300x200?text=Cake+Shop"
+  },
+  {
+    "id": 48,
+    "name": "Biryani Darbar",
+    "rating": 4.6,
+    "deliveryTime": "25-55 mins",
+    "cuisine": [
+      "Biryani",
+      "Mughlai"
+    ],
+    "location": "Old Bazar",
+    "offer": "\u20b9175 OFF ABOVE \u20b9699",
+    "image": "https://via.placeholder.com/300x200?text=Biryani+Darbar"
+  },
+  {
+    "id": 49,
+    "name": "Tikka Tales",
+    "rating": 4.7,
+    "deliveryTime": "25-55 mins",
+    "cuisine": [
+      "Tandoor",
+      "Snacks"
+    ],
+    "location": "MG Road",
+    "offer": "ITEMS AT \u20b999",
+    "image": "https://via.placeholder.com/300x200?text=Tikka+Tales"
+  },
+  {
+    "id": 50,
+    "name": "Snack Attack",
+    "rating": 4.0,
+    "deliveryTime": "26-55 mins",
+    "cuisine": [
+      "Snacks",
+      "Fast Food"
+    ],
+    "location": "Satkar Chowk",
+    "offer": null,
+    "image": "https://via.placeholder.com/300x200?text=Snack+Attack"
+  }
+]
